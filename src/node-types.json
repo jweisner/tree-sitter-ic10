@@ -311,6 +311,10 @@
     "named": false
   },
   {
+    "type": "Advance",
+    "named": false
+  },
+  {
     "type": "AirRelease",
     "named": false
   },
@@ -1607,7 +1611,15 @@
     "named": false
   },
   {
+    "type": "SettingInput2",
+    "named": false
+  },
+  {
     "type": "SettingOutput",
+    "named": false
+  },
+  {
+    "type": "SettingOutput2",
     "named": false
   },
   {

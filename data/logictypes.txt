@@ -1,5 +1,6 @@
 Acceleration
 Activate
+Advance
 AirRelease
 AlignmentError
 Altitude
@@ -300,7 +301,9 @@ SemiMajorAxis
 Setpoint
 Setting
 SettingInput
+SettingInput2
 SettingOutput
+SettingOutput2
 SignalID
 SignalStrength
 Sites
